@@ -6,6 +6,10 @@
 
 ### What I'm working on now
 
+- 🎮 [ansible-workstation](https://github.com/siliconjesus/ansible-workstation) - rebuilt for Fedora 45: one playbook builds my AI and gaming workstation (NVIDIA, Btrfs subvolumes, zram, hardening, automatic updates, local LLMs, a research lab), so a reinstall is one command.
+- 🔒 [lockdown](https://github.com/siliconjesus/lockdown) - my Linux hardening script, updated for current distros, now with rollback.
+- 📡 [beacon](https://github.com/siliconjesus/beacon) - a check-in dashboard for every machine in the house: bash/PowerShell agents (down to Solaris 9) reporting to a Go + SQLite + htmx hub.
+- ⚙️ [rcfiles](https://github.com/siliconjesus/rcfiles) - my dotfiles: bash history and `~/.bashrc.d`, git defaults, vim and readline settings, shared between Linux and macOS.
 - 🛜 [unifi-ansible-toolkit](https://github.com/siliconjesus/unifi-ansible-toolkit) - Ansible and Python tooling for UniFi gateways: read-only config export, inventory generation, nightly git snapshots.
 - 🖥️ Restoring vintage Sun and SGI machines and building a homelab around them.
 - 🌐 [siliconjes.us](https://siliconjes.us) - my small, hand-written HTML landing page.
